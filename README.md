@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Campus
 
 A simple Flutter application that helps students manage their class schedules, follow campus announcements, view Alexandria weather, and update their profiles.
@@ -286,8 +287,10 @@ An APK is used to install and try the Android application. The source ZIP is req
 
 ## Documentation
 
-- [English Team Guide](docs/TEAM_GUIDE_EN.pdf)
-- [Arabic Team Guide](docs/TEAM_GUIDE_AR.pdf)
 - [Code Map](docs/CODE_MAP.md)
 - [Verification Notes](docs/VERIFICATION.md)
 - [Test Checklist](docs/TEST_CHECKLIST.md)
+=======
+# Smart-Campus-App
+A simple Flutter app to make campus life easier for students.
+>>>>>>> 7857516650bdb484a0e0bcb6a5a4094c26ec9d70
