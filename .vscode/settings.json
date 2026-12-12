@@ -1,0 +1,8 @@
+{
+  "dart.env": {
+    "GIT_CONFIG_COUNT": "0"
+  },
+  "terminal.integrated.env.windows": {
+    "GIT_CONFIG_COUNT": "0"
+  }
+}

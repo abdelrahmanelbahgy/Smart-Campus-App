@@ -1,0 +1,12 @@
+{
+  "welcome": {
+    "title": "Welcome to Smart Campus",
+    "body": "Follow campus news and keep your class schedule up to date.",
+    "timestamp": 1790838000000
+  },
+  "library": {
+    "title": "Library opening hours",
+    "body": "The library is open from 9 AM to 5 PM.",
+    "timestamp": 1790841600000
+  }
+}

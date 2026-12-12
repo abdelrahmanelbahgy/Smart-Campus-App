@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"name": "Smart Campus - Demo", "request": "launch", "type": "dart", "toolArgs": ["--dart-define=DEMO_MODE=true"]},
+    {"name": "Smart Campus - Firebase", "request": "launch", "type": "dart", "toolArgs": ["--dart-define=DEMO_MODE=false"]}
+  ]
+}
